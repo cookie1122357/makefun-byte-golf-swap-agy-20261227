@@ -12,6 +12,7 @@ const outputPath = path.join(outputDir, inputFile.replace(/\.in$/, ".out"));
 fs.mkdirSync(outputDir, { recursive: true });
 const inputText = fs.readFileSync(inputPath, "utf8");
 
+// Swap every adjacent pair of Unicode code points in a single line.
 function swapAdjacentPairs(line: string): string {
   const characters = [...line];
   for (let index = 0; index + 1 < characters.length; index += 2) {

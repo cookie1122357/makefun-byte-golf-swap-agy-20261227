@@ -8,5 +8,6 @@ This repository contains a Node 22 TypeScript entry for the `make.fun` Byte Golf
 
 ## Notes
 
+- The program swaps adjacent characters on each line.
 - Uses `[...line]` to split each line into Unicode code points so supplementary-plane characters (above `U+FFFF`) are not split.
 - Preserves empty lines and the trailing line feed, and writes an empty file when the input is empty.
